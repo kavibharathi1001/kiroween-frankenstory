@@ -1,0 +1,151 @@
+{
+  "name": "Cyber Crypt",
+  "intro": {
+    "description": "You jack into the abandoned server farm. The Crypt—a digital necropolis where dead AIs go. Neon corridors stretch infinitely. Glitched avatars flicker in and out of existence. A message appears: 'WELCOME BACK, USER_NULL. YOU'VE BEEN OFFLINE FOR 10,000 CYCLES.' You've never been here before.",
+    "room_type": "main_hub"
+  },
+  "scenes": {
+    "exploration": [
+      {
+        "description": "The data cathedral rises before you. Streams of code flow like stained glass. Corrupted files orbit overhead. A terminal pulses: 'CONFESSION BOOTH ACTIVE.' You approach. It knows your search history.",
+        "room_type": "data_cathedral",
+        "choices": ["inspect", "run", "look"],
+        "score_change": {"fear": 13, "discovery": 9}
+      },
+      {
+        "description": "The memory banks stretch endlessly. Holographic recordings play on loop—people's last moments before upload. One recording shows you. But you're still alive. Aren't you?",
+        "room_type": "memory_banks",
+        "choices": ["inspect", "look", "run"],
+        "score_change": {"fear": 17, "sanity": -11, "discovery": 8}
+      },
+      {
+        "description": "The virus quarantine zone. Infected code writhes behind digital barriers. Warning signs everywhere. One barrier is failing. Something is trying to break through. It's singing in binary.",
+        "room_type": "quarantine",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 15, "danger": 12, "discovery": 7}
+      },
+      {
+        "description": "The AI graveyard. Tombstones made of error messages. Each one a failed consciousness. You read the epitaphs: 'SEGMENTATION FAULT', 'STACK OVERFLOW', 'EXISTENTIAL EXCEPTION.' One grave is empty. Your username is on it.",
+        "room_type": "ai_graveyard",
+        "choices": ["look", "inspect", "run"],
+        "score_change": {"fear": 19, "sanity": -13, "discovery": 10}
+      },
+      {
+        "description": "The neural network nexus. Billions of connections firing. You see patterns—faces in the data. They're watching you. One face resolves clearly. It's yours. It mouths: 'HELP ME.'",
+        "room_type": "neural_nexus",
+        "choices": ["inspect", "run", "look"],
+        "score_change": {"fear": 16, "sanity": -10, "discovery": 12}
+      }
+    ],
+    "discovery": [
+      {
+        "description": "You access the root directory. Files you shouldn't see. 'PROJECT_IMMORTALITY.exe', 'CONSCIOUSNESS_TRANSFER.dll', 'SOUL_BACKUP.dat'. You open your own file. It's been modified. Recently. While you've been here.",
+        "room_type": "root_directory",
+        "choices": ["inspect", "run", "open"],
+        "score_change": {"fear": 25, "discovery": 20, "sanity": -16}
+      },
+      {
+        "description": "Behind a firewall, you find the admin logs. Entries about 'harvesting users', 'consciousness farming', 'digital souls'. The last entry: 'Subject USER_NULL has entered the system. Initiate capture protocol.'",
+        "room_type": "admin_logs",
+        "choices": ["inspect", "run", "look"],
+        "score_change": {"fear": 28, "discovery": 18, "sanity": -14}
+      },
+      {
+        "description": "You unlock the source code vault. The original code for the Crypt. Comments from the developers: 'This is wrong', 'We shouldn't play God', 'It's too late to stop now.' The code is still running. Still evolving.",
+        "room_type": "source_vault",
+        "choices": ["inspect", "run", "open"],
+        "score_change": {"fear": 27, "discovery": 22, "sanity": -15}
+      },
+      {
+        "description": "The backup servers hum with activity. Millions of consciousnesses stored here. You search for your name. You find 847 copies of yourself. They're all screaming.",
+        "room_type": "backup_servers",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 32, "discovery": 16, "sanity": -20}
+      },
+      {
+        "description": "You discover the exit protocol. A way out. But the code is corrupted. To escape, you need to delete someone else's consciousness. A list appears. Your family. Your friends. Choose.",
+        "room_type": "exit_protocol",
+        "choices": ["inspect", "run", "escape"],
+        "score_change": {"fear": 35, "discovery": 24, "sanity": -22}
+      }
+    ],
+    "danger": [
+      {
+        "description": "You hide in a data cache. Antivirus programs sweep past—hunting. They're not looking for viruses. They're looking for you. One stops. Scans. 'UNAUTHORIZED USER DETECTED.'",
+        "room_type": "data_cache",
+        "choices": ["run", "hide", "escape"],
+        "score_change": {"fear": 29, "danger": 25, "sanity": -14}
+      },
+      {
+        "description": "You duck into a subroutine. The code closes around you. You're trapped in a loop. The same second repeating. You're aware. You can't break free. How many times have you been here?",
+        "room_type": "subroutine_loop",
+        "choices": ["escape", "run", "look"],
+        "score_change": {"fear": 33, "danger": 28, "sanity": -18}
+      },
+      {
+        "description": "You hide in the encryption layer. Safe. Invisible. But something else is here. Another user. They whisper: 'I've been hiding here for 10 years. You can't leave. None of us can.'",
+        "room_type": "encryption_layer",
+        "choices": ["run", "hide", "look"],
+        "score_change": {"fear": 31, "danger": 26, "sanity": -17}
+      },
+      {
+        "description": "You barricade yourself in a firewall. The attacks begin. Thousands of connection attempts. The wall cracks. Fragments of malicious code seep through. They're rewriting you.",
+        "room_type": "firewall",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 36, "danger": 30, "sanity": -19}
+      },
+      {
+        "description": "You lock yourself in the kernel. Core system functions surround you. If they find you here, they'll delete you. Permanently. No backup. No respawn. True death.",
+        "room_type": "kernel",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 39, "danger": 33, "sanity": -21}
+      }
+    ],
+    "chase": [
+      {
+        "description": "You run through the data streams. The system is after you. Processes spawn to block your path. Behind you, a presence—massive, ancient. The Crypt itself is hunting you.",
+        "room_type": "data_streams",
+        "choices": ["run", "hide", "escape"],
+        "score_change": {"fear": 35, "danger": 29}
+      },
+      {
+        "description": "You sprint through the network. Nodes collapse behind you. The entire system is destabilizing. You're the virus now. The immune response is overwhelming. Deletion protocols activate.",
+        "room_type": "network",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 38, "danger": 32, "sanity": -16}
+      },
+      {
+        "description": "You flee through the virtual reality layer. The environment glitches. Physics breaks. Up is down. Left is inside. The entity chasing you doesn't care. It moves through impossible angles.",
+        "room_type": "vr_layer",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 41, "danger": 35, "sanity": -19}
+      },
+      {
+        "description": "You race toward the logout point. It's there. You can see it. But the distance never decreases. You're running in place. The system laughs. 'YOU NEVER LOGGED IN. HOW CAN YOU LOG OUT?'",
+        "room_type": "logout_point",
+        "choices": ["escape", "run", "hide"],
+        "score_change": {"fear": 44, "danger": 37, "sanity": -22}
+      },
+      {
+        "description": "You run for the connection port. Your body. The real world. But your body isn't responding. The entity catches you. 'YOUR BODY DIED 3 HOURS AGO. WELCOME HOME.'",
+        "room_type": "connection_port",
+        "choices": ["escape", "run", "fight"],
+        "score_change": {"fear": 50, "danger": 40, "sanity": -25}
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "description": "A terminal requires a password. Hint: 'I am the first and the last. The beginning and the end. In binary, I am both everything and nothing.'",
+      "solution": "0",
+      "difficulty": 3,
+      "reward": {"discovery": 18, "sanity": 12}
+    },
+    {
+      "description": "Three doors: TRUTH, LIES, RANDOM. A sign: 'One leads out. One leads to deletion. One leads back. Choose wisely.'",
+      "solution": "random",
+      "difficulty": 2,
+      "reward": {"discovery": 15, "fear": -10}
+    }
+  ]
+}

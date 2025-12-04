@@ -1,0 +1,151 @@
+{
+  "name": "Abandoned Ship",
+  "intro": {
+    "description": "The SS Persephone drifts in fog-shrouded waters. You board via a rusted gangplank. The deck is slick with seaweed and something darker. Ship's bell tolls though no one rings it. Below deck, you hear singing—a sailor's shanty, but the words are wrong.",
+    "room_type": "main_deck"
+  },
+  "scenes": {
+    "exploration": [
+      {
+        "description": "The captain's quarters reek of brine and decay. Navigation charts cover the walls, all showing impossible routes to places that don't exist. The captain's log lies open: 'Day 847 at sea. The crew has stopped aging. I wish I could say the same for my mind.'",
+        "room_type": "captains_quarters",
+        "choices": ["inspect", "open", "run"],
+        "score_change": {"fear": 12, "discovery": 8}
+      },
+      {
+        "description": "The galley's stove still burns. A pot of stew bubbles—it smells fresh. The table is set for a meal never eaten. Barnacles grow on the inside of the portholes.",
+        "room_type": "galley",
+        "choices": ["look", "inspect", "run"],
+        "score_change": {"fear": 10, "sanity": -5}
+      },
+      {
+        "description": "Crew quarters stretch before you. Hammocks sway in rhythm with waves that aren't there. Personal effects scattered everywhere—photos of families, letters never sent. One hammock still has a shape in it.",
+        "room_type": "crew_quarters",
+        "choices": ["inspect", "hide", "run"],
+        "score_change": {"fear": 15, "sanity": -8}
+      },
+      {
+        "description": "The cargo hold is flooded ankle-deep. Crates float, their contents unknown. Something large moves beneath the water. You see a shadow pass—too big to be a rat.",
+        "room_type": "cargo_hold",
+        "choices": ["look", "run", "inspect"],
+        "score_change": {"fear": 18, "danger": 10}
+      },
+      {
+        "description": "The engine room is a maze of pipes and machinery. Everything still runs, pistons pumping, gears turning. But there's no fuel. No power source. It shouldn't be possible.",
+        "room_type": "engine_room",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 14, "discovery": 12}
+      }
+    ],
+    "discovery": [
+      {
+        "description": "You find the ship's safe behind a loose panel. Inside: a strange compass that points down, a key made of bone, and a photograph of the crew. In the photo, everyone's face is blurred except one—and it looks like you.",
+        "room_type": "hidden_safe",
+        "choices": ["inspect", "run", "open"],
+        "score_change": {"fear": 22, "discovery": 18, "sanity": -12}
+      },
+      {
+        "description": "A secret compartment in the floor reveals a shrine. Offerings to sea gods—or something claiming to be one. Fresh blood drips from the altar. The blood runs upward.",
+        "room_type": "shrine",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 25, "discovery": 15, "danger": 12}
+      },
+      {
+        "description": "You unlock the first mate's cabin. Walls covered in frantic writings: 'IT CAME FROM BELOW' repeated thousands of times. A porthole shows the ocean—but you're looking at it from underwater.",
+        "room_type": "first_mate_cabin",
+        "choices": ["look", "run", "inspect"],
+        "score_change": {"fear": 28, "discovery": 14, "sanity": -15}
+      },
+      {
+        "description": "The medical bay door opens. Operating table still has a patient—preserved perfectly, eyes open, watching you. Medical instruments float in the air, arranged in surgical formation.",
+        "room_type": "medical_bay",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 30, "discovery": 12, "sanity": -18}
+      },
+      {
+        "description": "You discover the radio room. Equipment sparks to life. A voice crackles through: 'SS Persephone, this is Coast Guard. You were reported lost at sea 50 years ago. How are you transmitting?'",
+        "room_type": "radio_room",
+        "choices": ["inspect", "run", "open"],
+        "score_change": {"fear": 32, "discovery": 20, "sanity": -14}
+      }
+    ],
+    "danger": [
+      {
+        "description": "You hide in a storage locker. Wet footsteps approach. They stop outside your door. Water seeps under the gap—more and more. The locker is filling. You're drowning in air.",
+        "room_type": "storage_locker",
+        "choices": ["run", "escape", "look"],
+        "score_change": {"fear": 30, "danger": 25, "sanity": -15}
+      },
+      {
+        "description": "You duck into a lifeboat. The canvas cover provides concealment. Something boards the boat with you. You feel it sit down. The boat begins to lower into water that isn't there.",
+        "room_type": "lifeboat",
+        "choices": ["run", "hide", "jump"],
+        "score_change": {"fear": 33, "danger": 28, "sanity": -16}
+      },
+      {
+        "description": "You squeeze into a ventilation shaft. It's tight. Too tight. The walls are getting closer. Or are you getting bigger? You hear breathing in the shaft—but it's not yours.",
+        "room_type": "ventilation",
+        "choices": ["escape", "run", "look"],
+        "score_change": {"fear": 35, "danger": 30, "sanity": -18}
+      },
+      {
+        "description": "You barricade yourself in the chart room. Maps come alive, oceans moving, landmasses shifting. The door splinters. A hand reaches through—waterlogged, covered in barnacles.",
+        "room_type": "chart_room",
+        "choices": ["run", "hide", "escape"],
+        "score_change": {"fear": 38, "danger": 32, "sanity": -20}
+      },
+      {
+        "description": "You lock yourself in the ammunition storage. Shells and bullets surround you. They begin to heat up. Glow red. The temperature spikes. They're going to explode.",
+        "room_type": "ammunition_storage",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 40, "danger": 35, "sanity": -17}
+      }
+    ],
+    "chase": [
+      {
+        "description": "You sprint through the corridors. The ship tilts violently. Water rushes in from nowhere. Behind you, something drags itself forward—you hear the scrape of barnacles on metal.",
+        "room_type": "corridor",
+        "choices": ["run", "hide", "climb"],
+        "score_change": {"fear": 36, "danger": 30}
+      },
+      {
+        "description": "You race up the stairs to the deck. Each step is slick. You slip, catch yourself. Looking back, you see a figure climbing—moving like a spider, all wrong angles.",
+        "room_type": "stairs",
+        "choices": ["run", "jump", "hide"],
+        "score_change": {"fear": 38, "danger": 32, "sanity": -14}
+      },
+      {
+        "description": "You burst onto the deck. Fog everywhere. You run toward the bow. The ship is sinking—no, rising. You're ascending into the sky. The thing pursuing you doesn't care about gravity.",
+        "room_type": "deck",
+        "choices": ["run", "jump", "hide"],
+        "score_change": {"fear": 42, "danger": 35, "sanity": -18}
+      },
+      {
+        "description": "You flee to the stern. The ocean below churns with shapes. The ship's wheel spins wildly. Ropes come alive, reaching for you like tentacles.",
+        "room_type": "stern",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 40, "danger": 33, "sanity": -16}
+      },
+      {
+        "description": "You run for the gangplank. It's there. You can escape. But with each step, the dock gets further away. The entity's cold hand grabs your ankle. You fall.",
+        "room_type": "gangplank",
+        "choices": ["escape", "run", "fight"],
+        "score_change": {"fear": 50, "danger": 40, "sanity": -25}
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "description": "The ship's wheel is locked. A riddle is carved into it: 'I am always hungry, I must always be fed. The finger I touch will soon turn red. What am I?'",
+      "solution": "fire",
+      "difficulty": 2,
+      "reward": {"discovery": 15, "sanity": 10}
+    },
+    {
+      "description": "A locked chest requires a direction. The compass points down. The map shows north. The stars show east. Which way leads to truth?",
+      "solution": "down",
+      "difficulty": 3,
+      "reward": {"discovery": 20, "fear": -10}
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "name": "Abandoned Carnival",
+  "intro": {
+    "description": "The Midnight Carnival stands frozen in time. Rusted rides creak in the wind. Faded banners promise 'ETERNAL FUN.' The ticket booth is empty, but a fresh ticket sits waiting for you. Music plays from somewhere—a calliope, distorted and wrong. The entrance gate swings open.",
+    "room_type": "entrance"
+  },
+  "scenes": {
+    "exploration": [
+      {
+        "description": "The carousel spins slowly, horses rising and falling. Their painted smiles are too wide. One horse turns its head to watch you pass. The music speeds up.",
+        "room_type": "carousel",
+        "choices": ["inspect", "run", "look"],
+        "score_change": {"fear": 11, "discovery": 6}
+      },
+      {
+        "description": "The funhouse mirrors stretch before you. Your reflection doesn't match your movements. In one mirror, you see yourself screaming. In another, you're not there at all.",
+        "room_type": "funhouse",
+        "choices": ["look", "inspect", "run"],
+        "score_change": {"fear": 16, "sanity": -10}
+      },
+      {
+        "description": "The game booths line the midway. Prizes still hang—stuffed animals with button eyes. One booth has a sign: 'Test Your Luck.' The bottles are arranged in a pattern that hurts to look at.",
+        "room_type": "game_booths",
+        "choices": ["inspect", "open", "run"],
+        "score_change": {"fear": 12, "discovery": 8}
+      },
+      {
+        "description": "The Ferris wheel looms overhead, still turning. Empty seats rock gently. Except one—someone sits in the top car. They wave at you. The wheel stops with that car at the bottom.",
+        "room_type": "ferris_wheel",
+        "choices": ["look", "run", "inspect"],
+        "score_change": {"fear": 18, "sanity": -12}
+      },
+      {
+        "description": "The food court smells of popcorn and cotton candy. Fresh. The vendors are gone, but the grills are still hot. A corn dog rotates on a warmer. It's been rotating for decades.",
+        "room_type": "food_court",
+        "choices": ["inspect", "look", "run"],
+        "score_change": {"fear": 10, "discovery": 7}
+      }
+    ],
+    "discovery": [
+      {
+        "description": "You find the fortune teller's tent. Crystal ball glows with inner light. Cards spread on the table show your past, present, and future. The future card is blank—no, it's showing this moment. You watching yourself.",
+        "room_type": "fortune_tent",
+        "choices": ["inspect", "run", "look"],
+        "score_change": {"fear": 24, "discovery": 16, "sanity": -14}
+      },
+      {
+        "description": "Behind the shooting gallery, you discover the staff area. Lockers stand open. Inside one: newspaper clippings about disappearances. All dated the same night—the carnival's last night. Tonight's date.",
+        "room_type": "staff_area",
+        "choices": ["inspect", "run", "open"],
+        "score_change": {"fear": 26, "discovery": 18, "sanity": -12}
+      },
+      {
+        "description": "You unlock the manager's office. Walls covered in photos of carnival-goers. Thousands of them. You find your photo among them—but you've never been here before. The photo is dated 50 years ago.",
+        "room_type": "managers_office",
+        "choices": ["inspect", "run", "look"],
+        "score_change": {"fear": 30, "discovery": 20, "sanity": -18}
+      },
+      {
+        "description": "The maintenance tunnel leads underground. Machinery that runs the rides—all still operating. In the center, a control panel with one button: 'RESET.' A note: 'Press to end the loop.'",
+        "room_type": "maintenance_tunnel",
+        "choices": ["inspect", "open", "run"],
+        "score_change": {"fear": 22, "discovery": 22, "danger": 10}
+      },
+      {
+        "description": "You find the clown's dressing room. Makeup mirrors lined with lights. Costumes hang on racks. One clown suit is wet with fresh blood. In the mirror, you see a clown standing behind you. You turn—nothing there.",
+        "room_type": "clown_dressing_room",
+        "choices": ["run", "inspect", "hide"],
+        "score_change": {"fear": 32, "discovery": 14, "sanity": -20}
+      }
+    ],
+    "danger": [
+      {
+        "description": "You hide in the ticket booth. Footsteps approach—heavy boots, squeaking. A clown peers through the window. Its smile is painted on, but underneath, you see teeth. Real teeth. Too many teeth.",
+        "room_type": "ticket_booth",
+        "choices": ["run", "hide", "look"],
+        "score_change": {"fear": 28, "danger": 24, "sanity": -16}
+      },
+      {
+        "description": "You crawl under the carousel platform. Gears grind above you. Something else crawls in with you. You hear giggling. Children's laughter. But there are no children.",
+        "room_type": "under_carousel",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 31, "danger": 26, "sanity": -18}
+      },
+      {
+        "description": "You duck into the haunted house ride. Animatronics lurch to life. Fake monsters. Except one isn't moving like the others. It's watching you. Learning. It steps off its platform.",
+        "room_type": "haunted_house",
+        "choices": ["run", "hide", "escape"],
+        "score_change": {"fear": 34, "danger": 28, "sanity": -17}
+      },
+      {
+        "description": "You hide in a prize booth. Stuffed animals surround you. Their button eyes all turn to look at you. They begin to move. Slowly. Deliberately. Closing in.",
+        "room_type": "prize_booth",
+        "choices": ["run", "escape", "look"],
+        "score_change": {"fear": 36, "danger": 30, "sanity": -19}
+      },
+      {
+        "description": "You lock yourself in the control room. Monitors show every corner of the carnival. On every screen, you see yourself hiding. But the angles are wrong. The cameras are watching from inside the room with you.",
+        "room_type": "control_room",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 38, "danger": 32, "sanity": -22}
+      }
+    ],
+    "chase": [
+      {
+        "description": "You run through the midway. Game booths explode with prizes as you pass. Behind you, calliope music grows louder. Something keeps pace—you hear bells jingling. Clown bells.",
+        "room_type": "midway",
+        "choices": ["run", "hide", "jump"],
+        "score_change": {"fear": 34, "danger": 28}
+      },
+      {
+        "description": "You sprint past the rides. They all activate at once. Lights flash. Music blares. The Ferris wheel spins wildly. Behind you, multiple footsteps. The entire carnival is chasing you.",
+        "room_type": "ride_area",
+        "choices": ["run", "hide", "escape"],
+        "score_change": {"fear": 37, "danger": 31, "sanity": -15}
+      },
+      {
+        "description": "You race through the funhouse. Mirrors shatter as you pass. Your reflections chase you from the glass. They're faster than you. They're catching up.",
+        "room_type": "funhouse_chase",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 40, "danger": 34, "sanity": -18}
+      },
+      {
+        "description": "You flee toward the exit. The path twists. Loops back. You're running in circles. The entrance is now the exit. The exit is now the entrance. You're trapped in the loop.",
+        "room_type": "exit_loop",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 43, "danger": 36, "sanity": -20}
+      },
+      {
+        "description": "You run for the gate. It's open. Freedom. But the carnival stretches. Expands. The exit gets further away. Behind you, a clown's hand grabs your shoulder. 'The show must go on.'",
+        "room_type": "gate",
+        "choices": ["escape", "run", "fight"],
+        "score_change": {"fear": 50, "danger": 40, "sanity": -25}
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "description": "Three balloons: red, blue, yellow. A sign reads: 'Pop the one that doesn't belong.' Red is warm. Blue is cold. Yellow is screaming.",
+      "solution": "yellow",
+      "difficulty": 2,
+      "reward": {"discovery": 15, "fear": -8}
+    },
+    {
+      "description": "A locked box at the ring toss. Riddle: 'I have cities but no houses, forests but no trees, water but no fish. What am I?'",
+      "solution": "map",
+      "difficulty": 1,
+      "reward": {"discovery": 12, "sanity": 8}
+    }
+  ]
+}

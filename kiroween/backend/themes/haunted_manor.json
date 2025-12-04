@@ -1,0 +1,157 @@
+{
+  "name": "Haunted Manor",
+  "intro": {
+    "description": "You stand before the Blackwood Manor. The Victorian mansion looms against a blood-red sky. Every window is dark except one on the third floor, where a candle flickers. The front door creaks open by itself, as if inviting you in. A cold wind pushes you forward.",
+    "room_type": "entrance_hall"
+  },
+  "scenes": {
+    "exploration": [
+      {
+        "description": "The grand foyer stretches before you. A massive chandelier hangs precariously overhead, swaying despite no breeze. Portraits line the walls—their eyes seem to follow your movement. A grandfather clock ticks backwards.",
+        "room_type": "foyer",
+        "choices": ["inspect", "open", "run"],
+        "score_change": {"fear": 10, "discovery": 5}
+      },
+      {
+        "description": "You enter the library. Thousands of books line floor-to-ceiling shelves. Some books are floating, pages turning on their own. You notice one book is glowing faintly—its title reads 'The Last Resident of Blackwood Manor.'",
+        "room_type": "library",
+        "choices": ["inspect", "open", "hide"],
+        "score_change": {"fear": 8, "discovery": 10}
+      },
+      {
+        "description": "The dining room table is set for thirteen guests. The food looks fresh, steam rising from the plates. But dust covers everything else. A wine glass tips over by itself, red liquid pooling on the white tablecloth.",
+        "room_type": "dining_room",
+        "choices": ["look", "run", "inspect"],
+        "score_change": {"fear": 12, "sanity": -5}
+      },
+      {
+        "description": "You find yourself in a child's bedroom. Toys are scattered everywhere. A music box plays a haunting lullaby. The rocking horse in the corner rocks slowly, as if someone just dismounted.",
+        "room_type": "bedroom",
+        "choices": ["inspect", "hide", "run"],
+        "score_change": {"fear": 15, "sanity": -8}
+      },
+      {
+        "description": "The conservatory is overgrown with dead plants. Moonlight streams through cracked glass panels. In the center, a fountain runs with black water. You see your reflection—but it's not moving with you.",
+        "room_type": "conservatory",
+        "choices": ["look", "run", "inspect"],
+        "score_change": {"fear": 18, "sanity": -10, "discovery": 8}
+      }
+    ],
+    "discovery": [
+      {
+        "description": "You open an ornate door to reveal a hidden study. Papers are scattered everywhere—research notes about 'opening the veil' and 'communion with the other side.' A ritual circle is drawn on the floor in what looks like dried blood.",
+        "room_type": "hidden_study",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 20, "discovery": 15, "danger": 10}
+      },
+      {
+        "description": "Behind a bookshelf, you discover a narrow passage. The walls are covered in scratch marks. At the end, you find a locked chest. You can hear something moving inside it.",
+        "room_type": "secret_passage",
+        "choices": ["open", "run", "inspect"],
+        "score_change": {"fear": 15, "discovery": 12, "danger": 8}
+      },
+      {
+        "description": "You unlock the attic door. Dust motes dance in the dim light. Old furniture is covered with sheets. In the corner, you find a mirror covered with a cloth. A note reads: 'DO NOT UNCOVER.'",
+        "room_type": "attic",
+        "choices": ["inspect", "run", "open"],
+        "score_change": {"fear": 22, "discovery": 10, "sanity": -12}
+      },
+      {
+        "description": "The basement door opens with a groan. Stone steps descend into darkness. You hear chanting echoing from below. The temperature drops twenty degrees instantly.",
+        "room_type": "basement_entrance",
+        "choices": ["run", "hide", "inspect"],
+        "score_change": {"fear": 25, "danger": 15, "sanity": -10}
+      },
+      {
+        "description": "You find the master bedroom. The bed is made perfectly. On the nightstand, a diary lies open. The last entry is dated today. It describes someone exploring the manor—doing exactly what you've been doing.",
+        "room_type": "master_bedroom",
+        "choices": ["inspect", "run", "hide"],
+        "score_change": {"fear": 30, "discovery": 20, "sanity": -15}
+      }
+    ],
+    "danger": [
+      {
+        "description": "You hide in a wardrobe. Through the crack, you see a figure glide past—translucent, wearing Victorian clothing. It stops. Turns. Looks directly at your hiding spot. The door handle begins to turn.",
+        "room_type": "hiding_spot",
+        "choices": ["run", "hide", "look"],
+        "score_change": {"fear": 28, "danger": 20, "sanity": -12}
+      },
+      {
+        "description": "You duck behind a curtain. Footsteps approach—heavy, deliberate. They stop right in front of you. You hold your breath. A cold hand touches the curtain from the other side.",
+        "room_type": "curtain_hiding",
+        "choices": ["run", "look", "hide"],
+        "score_change": {"fear": 30, "danger": 22, "sanity": -15}
+      },
+      {
+        "description": "You crawl under the bed. Dust fills your lungs. Something else is under here with you. You feel breath on your neck. A whisper: 'Found you.'",
+        "room_type": "under_bed",
+        "choices": ["run", "look", "escape"],
+        "score_change": {"fear": 35, "danger": 25, "sanity": -18}
+      },
+      {
+        "description": "You lock yourself in the bathroom. The mirror fogs up. Words appear: 'LET ME IN.' The door handle rattles violently. Cracks spread across the mirror.",
+        "room_type": "bathroom",
+        "choices": ["run", "hide", "look"],
+        "score_change": {"fear": 32, "danger": 23, "sanity": -16}
+      },
+      {
+        "description": "You barricade yourself in the pantry. Scratching sounds come from all sides. The walls. The ceiling. The floor. They're digging through. You can see fingers pushing through the wood.",
+        "room_type": "pantry",
+        "choices": ["run", "escape", "look"],
+        "score_change": {"fear": 40, "danger": 30, "sanity": -20}
+      }
+    ],
+    "chase": [
+      {
+        "description": "You sprint down the hallway. The corridor stretches impossibly long. Doors slam shut as you pass. Behind you, something is gaining—you can hear its ragged breathing.",
+        "room_type": "hallway",
+        "choices": ["run", "hide", "open"],
+        "score_change": {"fear": 35, "danger": 28}
+      },
+      {
+        "description": "You race up the stairs. They creak and splinter under your feet. Looking back, you see a shadow climbing after you—moving faster than should be possible. It has too many limbs.",
+        "room_type": "staircase",
+        "choices": ["run", "hide", "jump"],
+        "score_change": {"fear": 38, "danger": 30, "sanity": -15}
+      },
+      {
+        "description": "You burst through a door into a ballroom. Ghostly figures waltz in silence. They stop. Turn. Point at you. The entity behind you enters. The ghosts part to let it through.",
+        "room_type": "ballroom",
+        "choices": ["run", "hide", "escape"],
+        "score_change": {"fear": 42, "danger": 32, "sanity": -18}
+      },
+      {
+        "description": "You flee through the kitchen. Knives fly off the walls, embedding themselves in the doorframe behind you. Pots and pans crash. The gas stove ignites on its own. Fire spreads.",
+        "room_type": "kitchen",
+        "choices": ["run", "escape", "hide"],
+        "score_change": {"fear": 40, "danger": 35, "sanity": -12}
+      },
+      {
+        "description": "You run toward the exit. The front door is visible. Freedom. But with each step, it gets further away. The entity's hand grabs your shoulder. Ice cold. You scream.",
+        "room_type": "exit_attempt",
+        "choices": ["escape", "run", "fight"],
+        "score_change": {"fear": 50, "danger": 40, "sanity": -25}
+      }
+    ]
+  },
+  "puzzles": [
+    {
+      "description": "The grandfather clock shows 13 o'clock. A riddle is carved into its base: 'I have no voice but I can tell you stories. I have no hands but I can show you the way. What am I?'",
+      "solution": "book",
+      "difficulty": 2,
+      "reward": {"discovery": 15, "sanity": 10}
+    },
+    {
+      "description": "Three portraits hang in sequence. Each shows the same person aging. The plaques read: 'Past', 'Present', and a blank one. What should the third plaque say?",
+      "solution": "future",
+      "difficulty": 1,
+      "reward": {"discovery": 10, "fear": -5}
+    },
+    {
+      "description": "A music box requires a 4-digit code. Nearby, a poem reads: 'Born in spring, died in fall, lived for decades, remembered by all. The year the manor fell silent.'",
+      "solution": "1847",
+      "difficulty": 3,
+      "reward": {"discovery": 20, "sanity": 15}
+    }
+  ]
+}
